@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pupp's - pet care, grooming, training and healthy pet food.">
+  <title>Pupp's | Pet Care Website</title>
+
+  <!-- Bootstrap CSS and icons (saved in the bootstrap folder, so no internet is needed) -->
+  <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="bootstrap/bootstrap-icons.min.css">
+
+  <!-- Our own CSS (must come after Bootstrap) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container nav-box">
+      <a class="navbar-brand logo" href="#home"><span class="paw-icon">🐾</span> PUPP'S</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Open menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav mx-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Treats</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#food">Carrots &amp; Salmon</a></li>
+              <li><a class="dropdown-item" href="#food">Beef Meat &amp; Grain</a></li>
+              <li><a class="dropdown-item" href="#food">Chicken, Duck &amp; Rice</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="#pets">Pets</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn-outline-round" href="#booking">Book Now</a>
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- ========== HERO SECTION (with cat picture) ========== -->
+  <header id="home" class="container section">
+    <div class="row align-items-center g-5">
+
+      <div class="col-lg-6 grid-bg">
+        <h1 class="big-title">
+          Your
+          <img class="title-pill" src="img/two-kittens.jpg" alt="Two cute kittens">
+          <br>Pupp's best<br>friend
+          <span class="heart"><i class="bi bi-heart-fill"></i></span>
+        </h1>
+        <p class="my-4 hero-text">Training, grooming to nutrition &amp; exercise, there's caring worth often becomes the family.</p>
+        <a class="btn-yellow" href="#booking">Book a Schedule <span class="line">|</span> 🐱</a>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="hero-picture">
+          <img class="arch" src="img/hero-cat.jpg" alt="Cute kitten raising its paw">
+
+          <div class="toy">🧶</div>
+
+          <!-- Round badge: the text follows a circle using SVG -->
+          <div class="round-badge">
+            <svg viewBox="0 0 120 120" aria-hidden="true">
+              <path id="badgeCircle" d="M60,60 m-43,0 a43,43 0 1,1 86,0 a43,43 0 1,1 -86,0" fill="none"/>
+              <text><textPath href="#badgeCircle" textLength="262">BETTER AND HEALTHY • MAKES TOMORROW •</textPath></text>
+            </svg>
+            <span>🐾</span>
+          </div>
+
+          <div class="ticket orange-ticket">
+            <div class="ticket-icon">🐟</div>
+            <div>
+              <strong>FISH CUTLET</strong>
+              <p>Ingredient - Pumpkin, Meat, Fish Cutlet</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </header>
+
+
+  <!-- ========== TWO INFO CARDS ========== -->
+  <section class="container section">
+    <div class="row g-4">
+
+      <div class="col-lg-6">
+        <div class="info-card">
+          <img src="img/golden-puppy.jpg" alt="Golden retriever puppy">
+          <div class="info-text">
+            <h3>Learn how to care puppy's</h3>
+            <button class="link-button" type="button" data-bs-toggle="modal" data-bs-target="#articleModal">Read Article</button>
+          </div>
+          <div class="price">
+            <svg viewBox="0 0 120 120" aria-hidden="true">
+              <path id="priceCircle" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0" fill="none"/>
+              <text><textPath href="#priceCircle" textLength="274">GROOMING • EXERCISE • TRAINING •</textPath></text>
+            </svg>
+            <div><b>$13</b><small>MONTH</small></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="info-card">
+          <div class="bag bag-sky">
+            <span>PUPPY CARE</span>
+            <small>Meat ball</small>
+          </div>
+          <div class="info-text">
+            <h3>Basic nutrition meat ball</h3>
+            <a class="link-button" href="#food">Shop Now</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ========== PET COLLECTION ========== -->
+  <section id="pets" class="container section">
+    <div class="row align-items-center mb-4">
+      <div class="col-lg-7"><h2 class="title">Well groomed pet collection</h2></div>
+      <div class="col-lg-4"><p class="mb-0">We have huge collection of domestic animal.</p></div>
+    </div>
+
+    <div class="row g-4 text-center">
+      <div class="col-md-4">
+        <div class="pet-card orange"><img src="img/parrot.jpg" alt="Orange and yellow parrot" loading="lazy"></div>
+        <h3>Sunny Parrot</h3>
+      </div>
+      <div class="col-md-4">
+        <div class="pet-card yellow"><img src="img/poodle-puppy.jpg" alt="Small curly puppy wearing a blue shirt" loading="lazy"></div>
+        <h3>Poodle Puppy</h3>
+      </div>
+      <div class="col-md-4">
+        <div class="pet-card blue"><img src="img/spaniel-puppy.jpg" alt="Brown spaniel puppy with long ears" loading="lazy"></div>
+        <h3>Spaniel Puppy</h3>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== BEST FOOD ========== -->
+  <section class="container section">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6 text-center">
+        <img class="arch arch-small" src="img/owner-with-cat.jpg" alt="Pet owner hugging a cat" loading="lazy">
+      </div>
+      <div class="col-lg-6 grid-bg">
+        <h2 class="big-title medium">
+          The best food<br>for
+          <img class="title-pill" src="img/sleepy-puppy.jpg" alt="Puppy resting its head" loading="lazy">
+          your<br>furry friend
+        </h2>
+        <p class="my-4 hero-text">To provide your pet balanced and healthy life, to reduce sickness.</p>
+        <a class="btn-outline-round" href="#food">Order Now <span class="line">|</span> <i class="bi bi-bag-check"></i></a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== FOOD PRODUCTS ========== -->
+  <section id="food" class="container section">
+    <div class="food-box">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-8">
+          <div class="row g-3">
+            <!-- data-food is read by script.js when the Order button is clicked -->
+            <div class="col-sm-4">
+              <div class="food-card">
+                <div class="bag bag-green"><small>PUPP'S</small><span>CARROTS &amp; SALMON</span></div>
+                <button class="order-btn" type="button" data-food="Carrots & Salmon">Order</button>
+              </div>
+            </div>
+            <div class="col-sm-4">
+              <div class="food-card">
+                <div class="bag bag-red"><small>PUPP'S</small><span>BEEF MEAT &amp; GRAIN</span></div>
+                <button class="order-btn" type="button" data-food="Beef Meat & Grain">Order</button>
+              </div>
+            </div>
+            <div class="col-sm-4">
+              <div class="food-card">
+                <div class="bag bag-blue"><small>PUPP'S</small><span>CHICKEN, DUCK &amp; RICE</span></div>
+                <button class="order-btn" type="button" data-food="Chicken, Duck & Rice">Order</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4">
+          <h3 class="title small-title">Get our assistance to benefit your pet</h3>
+          <p class="mb-0">Foods are rich in vitamins, minerals, and fiber. Also a good source of antioxidants.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== SERVICES ========== -->
+  <section id="services" class="container section">
+    <div class="row align-items-center g-5">
+
+      <div class="col-lg-7 grid-bg">
+        <h2 class="title">How we serve our<br>pet parents</h2>
+        <p>Making pet rearing simpler for you. Our entire, well rounded routine is created with love.</p>
+
+        <div class="row align-items-center g-4 mt-1">
+          <div class="col-sm-5">
+            <!-- Clicking a button changes the text below (see script.js) -->
+            <button class="service-btn active" type="button" data-service="adoption">Adoption</button>
+            <button class="service-btn" type="button" data-service="fostering">Fostering</button>
+            <button class="service-btn" type="button" data-service="vaccination">Vaccination</button>
+            <button class="service-btn" type="button" data-service="grooming">Grooming</button>
+          </div>
+          <div class="col-sm-7">
+            <div class="tilt-photo">
+              <img src="img/owner-with-puppy.jpg" alt="Pet owner holding up a puppy" loading="lazy">
+              <span class="heart"><i class="bi bi-heart-fill"></i></span>
+            </div>
+          </div>
+        </div>
+        <p id="serviceText" class="service-text" aria-live="polite">Find a loving pet and give it a new home. We help you with every step.</p>
+      </div>
+
+      <div class="col-lg-5">
+        <div class="animal-grid">
+          <div class="animal-name">Bird</div>
+          <img src="img/two-birds.jpg" alt="Two parrots cuddling on a branch" loading="lazy">
+
+          <img src="img/cat.jpg" alt="Fluffy orange cat" loading="lazy">
+          <div class="ticket blue-ticket">
+            <div>
+              <h3>Cat</h3>
+              <p>Your furry friend is waiting for you.</p>
+            </div>
+          </div>
+
+          <div class="animal-name beige">Dogs</div>
+          <img src="img/dog.jpg" alt="Fluffy puppy with a blue collar" loading="lazy">
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ========== ABOUT + TESTIMONIAL ========== -->
+  <section id="about" class="container section">
+    <div class="about-box">
+      <div class="about-left">
+        <div class="fs-1">🐶</div>
+        <h2 class="title">What we care the most?</h2>
+        <p><span class="brand-word">PUPP'S —</span> has a unique pet service, starts with anatomic research, analyzes, and provides precise growth, and health.</p>
+      </div>
+
+      <div class="about-middle">
+        <div class="about-cell d-flex justify-content-between align-items-center">
+          <span>Clients<br>Testimonial</span>
+          <span id="reviewNumber" class="review-number">01 -</span>
+        </div>
+        <div class="about-cell review-cell" aria-live="polite">
+          <span class="quote"><i class="bi bi-quote"></i></span>
+          <p id="reviewText" class="mb-0">Thanks for your patience to take care of my Pudding for the whole week. Great care taker. Will definitely send my Pudding to you for home boarding again.</p>
+        </div>
+        <div class="about-cell">
+          <h3 id="reviewName">Shannon Pappert</h3>
+          <small id="reviewJob">Adventure Traveller</small>
+        </div>
+      </div>
+
+      <div class="about-right">
+        <div class="about-cell text-center">
+          <div class="dog-photo">
+            <img src="img/happy-dog.jpg" alt="Happy fluffy Pomeranian" loading="lazy">
+            <button id="nextReview" type="button" aria-label="Show next testimonial"><i class="bi bi-arrow-right"></i></button>
+          </div>
+          <small class="fw-semibold">Never miss a moment!</small>
+        </div>
+        <div class="about-cell text-center">
+          <a class="btn-outline-round" href="#booking">Book a Schedule <span class="line">|</span> 🐶</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== BOOKING FORM ========== -->
+  <section id="booking" class="container section">
+    <div class="booking-box">
+      <h2 class="title text-center">Book a schedule</h2>
+      <p class="text-center mb-4">Fill in the form and we will contact you. Fields with * are required.</p>
+
+      <!-- novalidate = turn off browser messages, because script.js shows our own messages -->
+      <form id="bookingForm" novalidate>
+        <div class="row g-3">
+
+          <div class="col-md-6">
+            <label for="name" class="form-label">Full name *</label>
+            <input type="text" id="name" class="form-control" autocomplete="name" aria-describedby="nameError">
+            <div id="nameError" class="invalid-feedback"></div>
+          </div>
+
+          <div class="col-md-6">
+            <label for="email" class="form-label">Email *</label>
+            <input type="email" id="email" class="form-control" placeholder="you@example.com" autocomplete="email" aria-describedby="emailError">
+            <div id="emailError" class="invalid-feedback"></div>
+          </div>
+
+          <div class="col-md-6">
+            <label for="phone" class="form-label">Phone *</label>
+            <input type="tel" id="phone" class="form-control" autocomplete="tel" aria-describedby="phoneError">
+            <div id="phoneError" class="invalid-feedback"></div>
+          </div>
+
+          <div class="col-md-6">
+            <label for="date" class="form-label">Date *</label>
+            <input type="date" id="date" class="form-control" aria-describedby="dateError">
+            <div id="dateError" class="invalid-feedback"></div>
+          </div>
+
+          <div class="col-md-6">
+            <label for="pet" class="form-label">Your pet *</label>
+            <select id="pet" class="form-select" aria-describedby="petError">
+              <option value="">Choose a pet</option>
+              <option>Cat</option>
+              <option>Dog</option>
+              <option>Bird</option>
+              <option>Other</option>
+            </select>
+            <div id="petError" class="invalid-feedback"></div>
+          </div>
+
+          <div class="col-md-6">
+            <label for="service" class="form-label">Service *</label>
+            <select id="service" class="form-select" aria-describedby="serviceError">
+              <option value="">Choose a service</option>
+              <option>Adoption</option>
+              <option>Fostering</option>
+              <option>Vaccination</option>
+              <option>Grooming</option>
+              <option>Training</option>
+              <option>Food Order</option>
+            </select>
+            <div id="serviceError" class="invalid-feedback"></div>
+          </div>
+
+          <div class="col-12">
+            <label for="message" class="form-label">Message (optional)</label>
+            <textarea id="message" class="form-control" rows="3" maxlength="300"></textarea>
+          </div>
+
+          <div class="col-12 text-center">
+            <button class="btn-yellow" type="submit">Submit Booking <span class="line">|</span> 🐾</button>
+          </div>
+        </div>
+      </form>
+
+      <div id="bookingSuccess" class="alert alert-success text-center mt-4 mb-0 d-none" role="status"></div>
+    </div>
+  </section>
+
+
+  <!-- ========== YELLOW STRIP ========== -->
+  <div class="strip">
+    <span>Grooming 🎀</span>
+    <span>Health 💊</span>
+    <span>Feeding 🐟</span>
+    <span>Love ❤️</span>
+    <span>Sitting 🐶</span>
+  </div>
+
+
+  <!-- ========== FOOTER ========== -->
+  <footer id="contact">
+    <div class="container">
+      <div class="row g-5 py-5">
+
+        <div class="col-lg-4">
+          <h4>Quick Links</h4>
+          <div class="row">
+            <div class="col-6">
+              <a href="#about">About</a>
+              <a href="#pets">Pets</a>
+              <a href="#food">Treats</a>
+            </div>
+            <div class="col-6">
+              <a href="#services">Services</a>
+              <a href="#booking">Booking</a>
+              <a href="#home">Back to top</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 text-center footer-middle">
+          <div class="logo footer-logo"><span class="paw-icon">🐾</span> PUPP'S</div>
+          <p>Leave your pets in safe Hands</p>
+          <div class="social">
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="https://www.tiktok.com" target="_blank" rel="noopener" aria-label="TikTok"><i class="bi bi-tiktok"></i></a>
+            <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-4">
+          <h4>Subscribe</h4>
+          <form id="subscribeForm" novalidate>
+            <div class="subscribe-box">
+              <input type="email" id="subscribeEmail" placeholder="E-mail" aria-label="Your email" autocomplete="email" aria-describedby="subscribeMessage">
+              <button type="submit" aria-label="Subscribe">🐾</button>
+            </div>
+            <div id="subscribeMessage" class="subscribe-message" role="status"></div>
+          </form>
+          <p class="mb-1"><i class="bi bi-envelope me-2"></i>mail@pupps.com</p>
+          <p class="fw-semibold mb-0">+202-555-0157</p>
+        </div>
+
+      </div>
+      <div class="copyright">© 2026 Aronno. All Rights Reserved. Made with ❤️ for pets by Aronno.</div>
+    </div>
+  </footer>
+
+
+  <!-- ========== ARTICLE POPUP (Bootstrap modal) ========== -->
+  <div class="modal fade" id="articleModal" tabindex="-1" aria-labelledby="articleTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h3 class="modal-title" id="articleTitle">How to care for your puppy</h3>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <ul class="mb-0">
+            <li>Give fresh water every day.</li>
+            <li>Feed small meals, three to four times a day.</li>
+            <li>Visit a vet for vaccines and regular check-ups.</li>
+            <li>Brush the coat every week.</li>
+            <li>Play and train for a few minutes each day.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Bootstrap JS, then our own JS -->
+  <script src="bootstrap/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
